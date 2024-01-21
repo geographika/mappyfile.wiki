@@ -10,7 +10,7 @@ In 2023 mappyfile became an [OSGeo Community Project](https://www.osgeo.org/proj
 have an approved budget of $300 USD (see [this wiki page](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#Community_Projects)). In 2024
 a budget request will be made to the OSGeo board for the following items:
 
-- Resolve the following issues https://github.com/geographika/mappyfile/issues/199
+- Resolve the following issue https://github.com/geographika/mappyfile/issues/199
 - The creation of a new logo for the project would be welcomed. 
 
 
