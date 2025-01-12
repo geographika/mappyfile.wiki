@@ -11,7 +11,6 @@ have an approved budget of $300 USD (see [this wiki page](https://wiki.osgeo.org
 a budget request will be made to the OSGeo board for the following items:
 
 - Resolve the following issue https://github.com/geographika/mappyfile/issues/199
-- The creation of a new logo for the project would be welcomed. 
 - Create a quickstart page for [OSGeoLive](http://live.osgeo.org/en/index.html)
 
 
