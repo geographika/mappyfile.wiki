@@ -15,11 +15,12 @@ a budget request will be made to the OSGeo board for the following items:
 
 ## Completed Work in 2024
 
-- Talk given at FOSS4G Europe 2024 in Tartu. 
+- Talk given at FOSS4G Europe 2024 in Tartu:
   - [Talk Abstract](https://talks.osgeo.org/foss4g-europe-2024/talk/GRKMVR/)
   - [Presentation](https://geographika.github.io/mappyfile-foss4geurope-2024/)
   - [Video](https://www.youtube.com/watch?v=0qyg3srXIi4)
 
-
-
+- 2 new releases:
+  - [v1.0.1](https://github.com/geographika/mappyfile/releases/tag/v1.0.1)
+  - [v1.0.2](https://github.com/geographika/mappyfile/releases/tag/v1.0.2)
 
