@@ -13,7 +13,7 @@ a budget request will be made to the OSGeo board for the following items:
 - Resolve the following issue https://github.com/geographika/mappyfile/issues/199
 - The creation of a new logo for the project would be welcomed. 
 
-## Results
+## Completed Work in 2024
 
 - Talk given at FOSS4G Europe 2024 in Tartu. 
   - [Talk Abstract](https://talks.osgeo.org/foss4g-europe-2024/talk/GRKMVR/)
